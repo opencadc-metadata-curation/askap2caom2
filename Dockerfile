@@ -1,4 +1,4 @@
-FROM opencadc/astropy
+FROM opencadc-metadata-curation/astropy
 
 RUN pip install astropy && pip install numpy && \
         pip install spherical-geometry
